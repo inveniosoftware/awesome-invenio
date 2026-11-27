@@ -8,6 +8,9 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 
 ## Overlays
 
+Source code of InvenioRDM instances. These are just a few examples, see the
+[InvenioRDM showcase](https://inveniosoftware.org/showcase/) for a more complete list.
+
 * [CaltechDATA](https://github.com/caltechlibrary/caltechdata) - The [CaltechDATA](https://data.caltech.edu) InvenioRDM source code.
 * [CaltechAUTHORS](https://github.com/caltechlibrary/caltechauthors) - The [CaltechAUTHORS](https://authors.library.caltech.edu) InvenioRDM source code.
 * [CDS](https://github.com/CERNDocumentServer/cds-rdm) - New CERN Institutional Repository CDS, based on InvenioRDM.
@@ -16,11 +19,17 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 
 ## Deployments
 
+Some examples of how to deploy InvenioRDM. For guidance, see the official
+[production deployment documentation](https://inveniordm.docs.cern.ch/operate/#production-deployment).
+
+* [Invenio Helm Charts](https://inveniordm.docs.cern.ch/operate/ops/deploy/#kubernetesopenshift-platform-as-a-service-paas) - Official Helm charts for Kubernetes and OpenShift.
 * [TU Graz Deployment](https://tu-graz-library.github.io/docs-repository) - Docker compose based deployment.
 * [Caltech Authors](https://github.com/caltechlibrary/caltechauthors?tab=readme-ov-file#caltechauthors) Single VM based deployment of v13.
 
 
 ## Extensions
+
+A list of extensions maintained by the community.
 
 ### Subjects
 * [invenio-subjects-mesh](https://github.com/galterlibrary/invenio-subjects-mesh) - MeSH topical subject terms with qualifiers for InvenioRDM
@@ -55,18 +64,23 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 
 ## For developers
 
+Tools to help you develop, try out and translate InvenioRDM.
+
 * [InvenioRDM Devbox blueprint](https://github.com/ulbmuenster/invenio-devbox) for a new take on developing
 * [InvenioRDM Starter](https://starter.front-matter.io/) - A single docker image installation of InvenioRDM
 * [Translation tools](https://github.com/oarepo/rdm-lang-tools/) - check for inconsistencies, merge transifex into a single .po file, upload back, check with the help of chatgpt, apply newest translations to an installed RDM.
 
-# Resources
+## Resources
 
-## Official Channels
+Where to get help and take part. To get involved, see how to
+[join the community](https://inveniordm.docs.cern.ch/community/).
+
+### Official Channels
 
 * [Discord Server](https://discord.gg/8qatqBC)
 * [Forum](https://invenio-talk.web.cern.ch/)
 
-# Contributing
+## Contributing
 
 Your contributions are always welcome! Please take a look at the
 [contribution guidelines](https://github.com/inveniosoftware/awesome-invenio/blob/master/CONTRIBUTING.md)
