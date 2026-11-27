@@ -1,0 +1,87 @@
+/* InvenioRDM look. Colours and header gradient follow
+   https://github.com/inveniosoftware/docs-invenio-rdm (MIT, CERN and others). */
+
+:root {
+  --invenio-blue: #0377cd;
+  --invenio-dark-blue: #003258;
+  --invenio-coral: #fb8273;
+}
+
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: var(--invenio-blue);
+  --md-primary-fg-color--light: #3592d7;
+  --md-primary-fg-color--dark: var(--invenio-dark-blue);
+  --md-accent-fg-color: #c2473a; /* darker coral, readable on white */
+  --md-typeset-a-color: #0369b4;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: var(--invenio-dark-blue);
+  --md-accent-fg-color: var(--invenio-coral);
+  --md-typeset-a-color: #5cb3f2;
+}
+
+/* Header: the top slice of the banner on the inveniordm.docs.cern.ch home page.
+   Same gradient stops, sized to the banner's 673px height. */
+[data-md-color-scheme="default"] .md-header {
+  background: linear-gradient(
+      12deg,
+      var(--invenio-blue),
+      var(--invenio-blue) 52.52%,
+      rgba(251, 130, 115, 0.69)
+    )
+    top / 100% 673px no-repeat #fff;
+}
+
+[data-md-color-scheme="slate"] .md-header {
+  background: linear-gradient(
+      12deg,
+      hsla(205, 99%, 30%, 0.432),
+      rgba(1, 88, 150, 0.438) 52.52%,
+      rgba(179, 93, 81, 0.329)
+    )
+    top / 100% 673px no-repeat #1e2129;
+}
+
+.md-header__button.md-logo img,
+.md-header__button.md-logo svg {
+  height: 1.6rem;
+  width: auto;
+}
+
+/* Headings */
+.md-typeset h1 {
+  color: var(--md-default-fg-color);
+  font-weight: 700;
+}
+
+.md-typeset h2 {
+  font-weight: 700;
+}
+
+.md-typeset h2::after {
+  content: "";
+  display: block;
+  width: 2.4rem;
+  height: 0.15rem;
+  margin-top: 0.3rem;
+  border-radius: 0.1rem;
+  background: linear-gradient(90deg, var(--invenio-blue), var(--invenio-coral));
+}
+
+/* List entries */
+.md-typeset ul li::marker {
+  color: var(--invenio-coral);
+}
+
+.md-typeset ul li > a:first-child {
+  font-weight: 700;
+}
+
+/* The site is a single page, so the left navigation only repeats the title.
+   Below this width it is the drawer menu, which stays. */
+@media screen and (min-width: 76.25em) {
+  .md-sidebar--primary {
+    display: none;
+  }
+}
