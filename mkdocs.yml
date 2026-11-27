@@ -4,8 +4,12 @@ site_description: A curated list of awesome InvenioRDM and Invenio extensions, o
 site_author: Esteban J. G. Gabancho
 repo_name: inveniosoftware/awesome-invenio
 repo_url: https://github.com/inveniosoftware/awesome-invenio
+# docs/index.md is a symlink to README.md; watch the target so `serve` rebuilds.
+watch:
+  - README.md
 theme:
   name: material
+  variant: classic
   palette:
     primary: blue
     accent: pink

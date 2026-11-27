@@ -1,6 +1,5 @@
 .DS_Store
 
-docs/index.md
 site/
 
 .venv

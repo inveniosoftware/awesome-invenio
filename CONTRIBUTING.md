@@ -12,6 +12,14 @@ Your contributions are always welcome!
 * Add a section if needed.
     * Add the section description.
     * Add the section title to Table of Contents.
-* Search previous Pull Requests or Issues before making a new one, as yours may be a duplicate.
-* Check your spelling and grammar.
-* Remove any trailing whitespace.
+
+## Preview the website locally
+
+The website is built from `README.md` with [Zensical](https://zensical.org/).
+With [uv](https://docs.astral.sh/uv/getting-started/installation/) installed, run:
+
+```bash
+uv run zensical serve
+```
+
+Then open <http://localhost:8000>.
